@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# Data and Outputs
+dataset_extract/
+classified_output/
+*.pdf
+.DS_Store
+
+# Tooling
+.railway/

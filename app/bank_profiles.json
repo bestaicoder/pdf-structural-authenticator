@@ -1,0 +1,2964 @@
+{
+  "Bineo": {
+    "creator": [
+      "PDFium",
+      "OpenText Exstream Version 16.6.31 64-bit (DBCS)"
+    ],
+    "producer": [
+      "",
+      "iOS Version 18.4.1 (Build 22E252) Quartz PDFContext",
+      "PDFium"
+    ],
+    "format": [
+      "PDF 1.7",
+      "PDF 1.3",
+      "PDF 1.5"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      12,
+      13,
+      15,
+      26,
+      59
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      18,
+      20,
+      7
+    ],
+    "font_types_p1": [
+      [
+        "TrueType",
+        "Type0"
+      ],
+      [
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      0,
+      10
+    ],
+    "img_0_width": [
+      0,
+      870
+    ],
+    "img_0_height": [
+      0,
+      383
+    ],
+    "img_0_bpc": [
+      8,
+      0
+    ],
+    "img_0_colorspace": [
+      "",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      119,
+      120,
+      121,
+      122,
+      123,
+      125,
+      127
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Inbursa": {
+    "creator": [
+      "Quadient~Inspire~15.0.829.1",
+      "Quadient~Inspire~16.0.781.18"
+    ],
+    "producer": [
+      ""
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.5"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      11,
+      5,
+      6,
+      7
+    ],
+    "font_types_p1": [
+      [
+        "Type0",
+        "Type1"
+      ],
+      [
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      3
+    ],
+    "img_0_width": [
+      816,
+      1181
+    ],
+    "img_0_height": [
+      1056,
+      481
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "Indexed",
+      "DeviceRGB",
+      "DeviceCMYK"
+    ],
+    "vector_draws_count_p1": [
+      69,
+      104,
+      76,
+      83,
+      90,
+      59
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Consubanco 1": {
+    "creator": [
+      ""
+    ],
+    "producer": [
+      ""
+    ],
+    "format": [
+      "PDF 1.4"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      11,
+      7
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      2
+    ],
+    "font_types_p1": [
+      [
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      3
+    ],
+    "img_0_width": [
+      612
+    ],
+    "img_0_height": [
+      140
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      45,
+      46
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Banamex type 3": {
+    "creator": [
+      "",
+      "InfoPrint Solutions Company Afp2Pdf Version: 302d-CM"
+    ],
+    "producer": [
+      "",
+      "UPDF"
+    ],
+    "format": [
+      "PDF 1.3",
+      "PDF 1.6"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      11,
+      13,
+      27,
+      21
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      2,
+      3,
+      4
+    ],
+    "font_types_p1": [
+      [
+        "TrueType"
+      ],
+      [
+        "TrueType",
+        "Type1"
+      ],
+      [
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      2,
+      3
+    ],
+    "img_0_width": [
+      638,
+      126
+    ],
+    "img_0_height": [
+      123,
+      198
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      94,
+      68,
+      69,
+      70
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "CityBanamex type 1": {
+    "creator": [
+      "",
+      "InfoPrint Solutions Company Afp2Pdf Version: 302d-CM"
+    ],
+    "producer": [
+      "",
+      "[ClibPDF Library 2.02-r1-2] 302d-CM Linux"
+    ],
+    "format": [
+      "PDF 1.3",
+      "PDF 1.6"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      33,
+      37,
+      11,
+      13,
+      15,
+      17,
+      21,
+      25,
+      27
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      2,
+      7
+    ],
+    "font_types_p1": [
+      [
+        "TrueType",
+        "Type1"
+      ],
+      [
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      1,
+      2
+    ],
+    "img_0_width": [
+      976,
+      1952
+    ],
+    "img_0_height": [
+      112,
+      76
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      65,
+      66,
+      102,
+      61,
+      63
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Banamex type 2": {
+    "creator": [
+      "",
+      "InfoPrint Solutions Company Afp2Pdf Version: 302d-CM"
+    ],
+    "producer": [
+      "",
+      "[ClibPDF Library 2.02-r1-2] 302d-CM Linux",
+      "iOS Version 18.3.1 (Build 22D72) Quartz PDFContext"
+    ],
+    "format": [
+      "PDF 1.3",
+      "PDF 1.6"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      32,
+      1,
+      40,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      55,
+      25,
+      28
+    ],
+    "page_1_width": [
+      531.0,
+      531.5,
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "font_types_p1": [
+      [
+        "TrueType"
+      ],
+      [
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      0,
+      1,
+      2
+    ],
+    "img_0_width": [
+      0,
+      273,
+      676
+    ],
+    "img_0_height": [
+      0,
+      89,
+      131
+    ],
+    "img_0_bpc": [
+      8,
+      0
+    ],
+    "img_0_colorspace": [
+      "",
+      "ICCBased",
+      "DeviceGray"
+    ],
+    "vector_draws_count_p1": [
+      32,
+      33,
+      34,
+      35,
+      41,
+      43,
+      57,
+      31
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "NU": {
+    "creator": [
+      "",
+      "PDFium",
+      "Samsung Electronics"
+    ],
+    "producer": [
+      "",
+      "iOS Version 18.6.2 (Build 22G100) Quartz PDFContext, AppendMode 1.1",
+      "Samsung Electronics",
+      "PDFium",
+      "OpenPDF 1.3.27"
+    ],
+    "format": [
+      "PDF 1.7",
+      "PDF 1.5"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      35,
+      37,
+      41,
+      44,
+      45,
+      49,
+      50,
+      60,
+      61,
+      67,
+      70,
+      101
+    ],
+    "page_1_width": [
+      595.0,
+      612.0
+    ],
+    "page_1_height": [
+      792.0,
+      842.0
+    ],
+    "fonts_count_p1": [
+      3
+    ],
+    "font_types_p1": [
+      [
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      8,
+      10,
+      4,
+      6
+    ],
+    "img_0_width": [
+      160,
+      156,
+      179,
+      76
+    ],
+    "img_0_height": [
+      160,
+      129,
+      76,
+      156
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceGray",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      2,
+      36,
+      21,
+      27,
+      29
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "CityBanamex type Priority": {
+    "creator": [
+      ""
+    ],
+    "producer": [
+      ""
+    ],
+    "format": [
+      "PDF 1.6"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      25,
+      13
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      6
+    ],
+    "font_types_p1": [
+      [
+        "TrueType"
+      ]
+    ],
+    "images_count_p1": [
+      3
+    ],
+    "img_0_width": [
+      1102
+    ],
+    "img_0_height": [
+      262
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      46
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Uala": {
+    "creator": [
+      "",
+      "Preview Masfactura"
+    ],
+    "producer": [
+      "PDFsharp 1.2.1269-g (www.pdfsharp.com)",
+      "iLovePDF"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.6"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      1,
+      35,
+      38,
+      7,
+      8,
+      104,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      9,
+      19,
+      53,
+      26,
+      27
+    ],
+    "page_1_width": [
+      609.4,
+      612.0
+    ],
+    "page_1_height": [
+      792.0,
+      793.7
+    ],
+    "fonts_count_p1": [
+      2,
+      4
+    ],
+    "font_types_p1": [
+      [
+        "TrueType"
+      ]
+    ],
+    "images_count_p1": [
+      3,
+      4
+    ],
+    "img_0_width": [
+      1585
+    ],
+    "img_0_height": [
+      375
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      65,
+      129
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Banamex type Priority": {
+    "creator": [
+      ""
+    ],
+    "producer": [
+      ""
+    ],
+    "format": [
+      "PDF 1.6"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      19,
+      35
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      6
+    ],
+    "font_types_p1": [
+      [
+        "TrueType",
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      3
+    ],
+    "img_0_width": [
+      1103
+    ],
+    "img_0_height": [
+      231
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      43,
+      46
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Scotiabank": {
+    "creator": [
+      "AFP Print Application"
+    ],
+    "producer": [
+      "CrawfordTech PDF Driver Version 4.8 64 Bit Build ID 6152 on November 21, 2018 at 19:56:07"
+    ],
+    "format": [
+      "PDF 1.2"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      22,
+      23,
+      25,
+      27,
+      29,
+      31,
+      36,
+      54
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      7
+    ],
+    "font_types_p1": [
+      [
+        "Type3"
+      ]
+    ],
+    "images_count_p1": [
+      3
+    ],
+    "img_0_width": [
+      2512
+    ],
+    "img_0_height": [
+      71
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceCMYK"
+    ],
+    "vector_draws_count_p1": [
+      83,
+      85,
+      86,
+      87,
+      89,
+      90,
+      126,
+      127
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Azteca": {
+    "creator": [
+      "",
+      "Samsung Electronics",
+      "Nitro Pro",
+      "PDFium",
+      "pdftopdf filter",
+      "Microsoft\u00ae Word 2013",
+      "Nitro PDF Pro 14 (14.17.2.29)",
+      "Quadient CXM AG~Inspire~14.0.113.0"
+    ],
+    "producer": [
+      "",
+      "3.0.26 (5.1.12)",
+      "iOS Version 18.3.2 (Build 22D82) Quartz PDFContext",
+      "Samsung Electronics",
+      "Pdftools SDK",
+      "iLovePDF",
+      "PDFium",
+      "; modified using iText\u00ae 5.5.13.3 \u00a92000-2022 iText Group NV (AGPL-version)",
+      "Microsoft\u00ae Word 2013",
+      "; modified using iText\u00ae 5.5.3 \u00a92000-2014 iText Group NV (AGPL-version)"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7",
+      "PDF 1.3",
+      "PDF 1.5"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15,
+      18,
+      19,
+      20,
+      23,
+      25,
+      27,
+      28,
+      45,
+      50,
+      81,
+      104
+    ],
+    "page_1_width": [
+      612.0,
+      614.4
+    ],
+    "page_1_height": [
+      792.0,
+      419.4,
+      871.7
+    ],
+    "fonts_count_p1": [
+      3,
+      6,
+      14,
+      18,
+      19,
+      27
+    ],
+    "font_types_p1": [
+      [
+        "TrueType"
+      ],
+      [
+        "Type0",
+        "Type1"
+      ],
+      [
+        "TrueType",
+        "Type0",
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      0,
+      3
+    ],
+    "img_0_width": [
+      0,
+      741
+    ],
+    "img_0_height": [
+      0,
+      41
+    ],
+    "img_0_bpc": [
+      0,
+      8
+    ],
+    "img_0_colorspace": [
+      "",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      83,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Stori": {
+    "creator": [
+      "Chromium"
+    ],
+    "producer": [
+      "Skia/PDF m124"
+    ],
+    "format": [
+      "PDF 1.4"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      60
+    ],
+    "page_1_width": [
+      576.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      20,
+      15
+    ],
+    "font_types_p1": [
+      [
+        "Type3"
+      ]
+    ],
+    "images_count_p1": [
+      1,
+      2
+    ],
+    "img_0_width": [
+      296,
+      216
+    ],
+    "img_0_height": [
+      78,
+      110
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "ICCBased"
+    ],
+    "vector_draws_count_p1": [
+      17,
+      20,
+      22,
+      25
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Spin": {
+    "creator": [
+      "",
+      "PDFKit",
+      "Adobe Illustrator CS6 (Windows)"
+    ],
+    "producer": [
+      "",
+      "Adobe PDF library 10.01",
+      "iLovePDF",
+      "PDFKit",
+      "iOS Version 17.5.1 (Build 21F90) Quartz PDFContext",
+      "iOS Version 18.3 (Build 22D63) Quartz PDFContext"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7",
+      "PDF 1.3",
+      "PDF 1.6"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      11,
+      15,
+      22
+    ],
+    "page_1_width": [
+      595.3,
+      612.0
+    ],
+    "page_1_height": [
+      792.0,
+      841.9
+    ],
+    "fonts_count_p1": [
+      3
+    ],
+    "font_types_p1": [
+      [
+        "Type0"
+      ],
+      [
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      1
+    ],
+    "img_0_width": [
+      364
+    ],
+    "img_0_height": [
+      270
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "ICCBased",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      8,
+      15,
+      16,
+      17,
+      18,
+      20
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Consubanco 2": {
+    "creator": [
+      ""
+    ],
+    "producer": [
+      ""
+    ],
+    "format": [
+      "PDF 1.5"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      37
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      3
+    ],
+    "font_types_p1": [
+      [
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      1
+    ],
+    "img_0_width": [
+      2847
+    ],
+    "img_0_height": [
+      506
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      49
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "CityBanamex type 2": {
+    "creator": [
+      "",
+      "InfoPrint Solutions Company Afp2Pdf Version: 302d-CM",
+      "Samsung Electronics",
+      "pdftopdf filter"
+    ],
+    "producer": [
+      "",
+      "Samsung Electronics",
+      "[ClibPDF Library 2.02-r1-2] 302d-CM Linux",
+      "iOS Version 18.3.1 (Build 22D72) Quartz PDFContext"
+    ],
+    "format": [
+      "PDF 1.7",
+      "PDF 1.3",
+      "PDF 1.6"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      1,
+      9,
+      11,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      29
+    ],
+    "page_1_width": [
+      531.5,
+      531.0,
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      2,
+      3,
+      4
+    ],
+    "font_types_p1": [
+      [
+        "TrueType"
+      ],
+      [
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      0,
+      2
+    ],
+    "img_0_width": [
+      0,
+      544,
+      676
+    ],
+    "img_0_height": [
+      0,
+      105,
+      131
+    ],
+    "img_0_bpc": [
+      0,
+      8,
+      1
+    ],
+    "img_0_colorspace": [
+      "",
+      "DeviceGray"
+    ],
+    "vector_draws_count_p1": [
+      32,
+      33,
+      34,
+      40,
+      41,
+      43,
+      57,
+      31
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Afirme": {
+    "creator": [
+      "Microsoft\u00ae Word 2019",
+      "PDFium",
+      "PDFsharp 1.3.1684-g (www.pdfsharp.com)"
+    ],
+    "producer": [
+      "Microsoft\u00ae Word 2019",
+      "PDFium",
+      "PDFsharp 1.3.1684-g (www.pdfsharp.com)",
+      "iOS Version 18.1.1 (Build 22B91) Quartz PDFContext"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      11,
+      12,
+      14,
+      15,
+      16,
+      19,
+      20,
+      22,
+      26,
+      27,
+      28,
+      33,
+      43,
+      58
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      2,
+      3,
+      4,
+      18,
+      27
+    ],
+    "font_types_p1": [
+      [
+        "TrueType"
+      ],
+      [
+        "TrueType",
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      1,
+      2,
+      4
+    ],
+    "img_0_width": [
+      1297,
+      1299
+    ],
+    "img_0_height": [
+      112,
+      1654
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "ICCBased",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      200,
+      10,
+      11,
+      12,
+      13,
+      14,
+      20,
+      21,
+      22,
+      23,
+      28
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Banamex type 1": {
+    "creator": [
+      "",
+      "InfoPrint Solutions Company Afp2Pdf Version: 302d-CM"
+    ],
+    "producer": [
+      "",
+      "[ClibPDF Library 2.02-r1-2] 302d-CM Linux"
+    ],
+    "format": [
+      "PDF 1.3",
+      "PDF 1.6"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      34,
+      37,
+      38,
+      9,
+      13,
+      14,
+      15,
+      17,
+      20,
+      22,
+      23,
+      25
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      2,
+      7
+    ],
+    "font_types_p1": [
+      [
+        "TrueType",
+        "Type1"
+      ],
+      [
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      1,
+      2,
+      5
+    ],
+    "img_0_width": [
+      217,
+      253,
+      543
+    ],
+    "img_0_height": [
+      51,
+      43,
+      108
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      66,
+      67,
+      100,
+      104,
+      63
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Finsus": {
+    "creator": [
+      "ReportLab PDF Library - www.reportlab.com",
+      "PDFium"
+    ],
+    "producer": [
+      "ReportLab PDF Library - www.reportlab.com",
+      "PDFium"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      11,
+      7
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      18
+    ],
+    "font_types_p1": [
+      [
+        "TrueType",
+        "Type0",
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      1
+    ],
+    "img_0_width": [
+      1327
+    ],
+    "img_0_height": [
+      1718
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      220
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Now": {
+    "creator": [
+      "",
+      "Samsung Electronics",
+      "Quadient~Inspire~15.0.836.6"
+    ],
+    "producer": [
+      "",
+      "Samsung Electronics",
+      "iLovePDF"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      1,
+      2
+    ],
+    "font_types_p1": [
+      [
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      1,
+      2
+    ],
+    "img_0_width": [
+      171
+    ],
+    "img_0_height": [
+      71
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      35,
+      7,
+      8,
+      12,
+      17,
+      20,
+      25
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "HSBC": {
+    "creator": [
+      "",
+      "Samsung Electronics"
+    ],
+    "producer": [
+      "Samsung Electronics",
+      "Xenos D2eVision v2",
+      "iOS Version 16.7.8 (Build 20H343) Quartz PDFContext"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7",
+      "PDF 1.3"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      32,
+      1,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      26
+    ],
+    "page_1_width": [
+      595.0,
+      612.0
+    ],
+    "page_1_height": [
+      792.0,
+      841.0
+    ],
+    "fonts_count_p1": [
+      8,
+      0,
+      5,
+      7
+    ],
+    "font_types_p1": [
+      [
+        "Type3"
+      ],
+      []
+    ],
+    "images_count_p1": [
+      210,
+      2,
+      3,
+      4
+    ],
+    "img_0_width": [
+      2192,
+      548,
+      2358,
+      511
+    ],
+    "img_0_height": [
+      2244,
+      2279,
+      9,
+      181,
+      189
+    ],
+    "img_0_bpc": [
+      8,
+      1
+    ],
+    "img_0_colorspace": [
+      "",
+      "ICCBased",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      68,
+      6,
+      71,
+      72,
+      73,
+      84,
+      54,
+      55,
+      56,
+      58,
+      63
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Banorte": {
+    "creator": [
+      "",
+      "PDFium",
+      "Samsung Electronics",
+      "XF Ultrascale 2013 8.5.0 build 3722"
+    ],
+    "producer": [
+      "XF Ultrascale 2013 8.5.0 build 3722",
+      "Samsung Electronics",
+      "Pdftools SDK",
+      "iOS Version 18.5 (Build 22F76) Quartz PDFContext",
+      "iLovePDF",
+      "iOS Version 18.1.1 (Build 22B91) Quartz PDFContext, AppendMode 1.1",
+      "3-Heights(TM) PDF Security Shell 4.8.25.2 (http://www.pdf-tools.com)",
+      "PDFium",
+      "3.0.30 (5.1.14)",
+      "PDF Candy"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7",
+      "PDF 1.6",
+      "PDF 1.5"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      33,
+      35
+    ],
+    "page_1_width": [
+      595.0,
+      612.0
+    ],
+    "page_1_height": [
+      792.0,
+      770.0
+    ],
+    "fonts_count_p1": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      20
+    ],
+    "font_types_p1": [
+      [
+        "Type0",
+        "Type1"
+      ],
+      [
+        "TrueType",
+        "Type0",
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "img_0_width": [
+      0,
+      4,
+      2076,
+      1038,
+      1500
+    ],
+    "img_0_height": [
+      0,
+      1,
+      155,
+      1214,
+      607
+    ],
+    "img_0_bpc": [
+      8,
+      0
+    ],
+    "img_0_colorspace": [
+      "",
+      "ICCBased",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      521,
+      523,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "BanCoppel": {
+    "creator": [
+      "INTERFACTURA SAPI de C.V.",
+      "",
+      "Samsung Electronics",
+      "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+      "PDFium",
+      "pdftopdf filter"
+    ],
+    "producer": [
+      "",
+      "DynamicPDF for .NET v7.0.1.40 (Build 22435)",
+      "Skia/PDF m135",
+      "iOS Version 26.1 (Build 23B85) Quartz PDFContext",
+      "Samsung Electronics",
+      "iOS Version 18.5 (Build 22F76) Quartz PDFContext",
+      "iOS Version 18.0.1 (Build 22A3370) Quartz PDFContext, AppendMode 1.1",
+      "iOS Version 18.7.4 (Build 22H218) Quartz PDFContext, AppendMode 1.1",
+      "iOS Version 18.6.2 (Build 22G100) Quartz PDFContext",
+      "PDFium",
+      "iOS Version 18.4.1 (Build 22E252) Quartz PDFContext, AppendMode 1.1",
+      "iText\u00ae 5.5.13.3 \u00a92000-2022 iText Group NV (AGPL-version)"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7",
+      "PDF 1.3",
+      "PDF 1.5"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      36,
+      39,
+      40,
+      42,
+      43,
+      46,
+      47,
+      49,
+      181,
+      54,
+      53,
+      60,
+      62,
+      64,
+      69,
+      103,
+      254
+    ],
+    "page_1_width": [
+      595.0,
+      612.0
+    ],
+    "page_1_height": [
+      792.0,
+      841.0
+    ],
+    "fonts_count_p1": [
+      2,
+      3,
+      12
+    ],
+    "font_types_p1": [
+      [
+        "Type0"
+      ],
+      [
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      1,
+      2,
+      4
+    ],
+    "img_0_width": [
+      198,
+      267,
+      694,
+      280,
+      120,
+      190
+    ],
+    "img_0_height": [
+      74,
+      172,
+      78,
+      52,
+      53,
+      55
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "ICCBased",
+      "Indexed",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      53,
+      55,
+      57
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Santander": {
+    "creator": [
+      "Samsung Electronics",
+      "Compart Docponent API (201701)",
+      "PDF24 Tools - OCR",
+      "Archivos"
+    ],
+    "producer": [
+      "",
+      "iOS Version 15.8.3 (Build 19H386) Quartz PDFContext",
+      "Samsung Electronics",
+      "iOS Version 17.5.1 (Build 21F90) Quartz PDFContext, AppendMode 1.1",
+      "iOS Version 18.5 (Build 22F76) Quartz PDFContext, AppendMode 1.1",
+      "Compart MFFPDF I/O Filter 2016-12-31 01:01:57"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      34,
+      49,
+      56,
+      61
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      0,
+      1
+    ],
+    "font_types_p1": [
+      [
+        "Type0"
+      ],
+      []
+    ],
+    "images_count_p1": [
+      7,
+      8,
+      9,
+      10,
+      120
+    ],
+    "img_0_width": [
+      75,
+      620,
+      655,
+      2324,
+      24
+    ],
+    "img_0_height": [
+      1,
+      67,
+      106,
+      81,
+      83
+    ],
+    "img_0_bpc": [
+      8,
+      1
+    ],
+    "img_0_colorspace": [
+      "",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Kapital bank": {
+    "creator": [
+      ""
+    ],
+    "producer": [
+      "FPDF 1.81"
+    ],
+    "format": [
+      "PDF 1.4"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      2,
+      4
+    ],
+    "page_1_width": [
+      595.3
+    ],
+    "page_1_height": [
+      841.9
+    ],
+    "fonts_count_p1": [
+      3
+    ],
+    "font_types_p1": [
+      [
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      5,
+      6
+    ],
+    "img_0_width": [
+      1760
+    ],
+    "img_0_height": [
+      778
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      58,
+      85
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "BBVA": {
+    "creator": [
+      "",
+      "Samsung Electronics",
+      "PDFium",
+      "GMC Software AG~Inspire Designer~10.0.90.0",
+      "GMC Software AG~Inspire~11.0.53.0",
+      "Canva",
+      "Quadient CXM AG~Inspire~14.0.217.0"
+    ],
+    "producer": [
+      "",
+      "iOS Version 18.3.2 (Build 22D82) Quartz PDFContext",
+      "Samsung Electronics",
+      "PDFium",
+      "iOS Version 18.6.2 (Build 22G100) Quartz PDFContext",
+      "iOS Version 18.1.1 (Build 22B91) Quartz PDFContext",
+      "iOS Version 18.4.1 (Build 22E252) Quartz PDFContext",
+      "Canva",
+      "3.0.24 (5.1.9)"
+    ],
+    "format": [
+      "PDF 1.7",
+      "PDF 1.4",
+      "PDF 1.3",
+      "PDF 1.6",
+      "PDF 1.5"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      32,
+      34,
+      36,
+      38,
+      41,
+      48
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      0,
+      8,
+      11,
+      12,
+      13,
+      14
+    ],
+    "font_types_p1": [
+      [
+        "Type0",
+        "Type1"
+      ],
+      []
+    ],
+    "images_count_p1": [
+      1,
+      2
+    ],
+    "img_0_width": [
+      1224,
+      174,
+      3508,
+      2550,
+      1275
+    ],
+    "img_0_height": [
+      1218,
+      3300,
+      36,
+      1583,
+      1650
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "ICCBased",
+      "DeviceRGB",
+      "DeviceCMYK"
+    ],
+    "vector_draws_count_p1": [
+      0,
+      1,
+      2,
+      16,
+      17,
+      20,
+      21
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "BanBajio": {
+    "creator": [
+      "Quadient~Inspire~15.0.836.6",
+      "EngageOne (r) Generate 6.6.9.152",
+      "EngageOne Generate 6.6.11.4072"
+    ],
+    "producer": [
+      "",
+      "Artifex Ghostscript 9.56.1",
+      "Artifex Ghostscript 9.27"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      42,
+      11,
+      12,
+      14,
+      38,
+      18,
+      20
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      3,
+      7
+    ],
+    "font_types_p1": [
+      [
+        "TrueType"
+      ],
+      [
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      10,
+      3
+    ],
+    "img_0_width": [
+      464,
+      420
+    ],
+    "img_0_height": [
+      16,
+      563,
+      15
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      0,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      113,
+      120,
+      125
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Openbank": {
+    "creator": [
+      "OpenText Exstream Version 16.6.40 64-bit",
+      "Canva"
+    ],
+    "producer": [
+      "",
+      "Canva"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      3,
+      4,
+      6,
+      9,
+      10,
+      12,
+      13,
+      28,
+      30
+    ],
+    "page_1_width": [
+      458.9,
+      459.0
+    ],
+    "page_1_height": [
+      594.0
+    ],
+    "fonts_count_p1": [
+      12,
+      6,
+      7
+    ],
+    "font_types_p1": [
+      [
+        "Type0"
+      ],
+      [
+        "TrueType",
+        "Type1"
+      ],
+      [
+        "Type1"
+      ]
+    ],
+    "images_count_p1": [
+      2,
+      3,
+      5
+    ],
+    "img_0_width": [
+      476,
+      316,
+      238
+    ],
+    "img_0_height": [
+      144,
+      56,
+      112
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "ICCBased",
+      "DeviceGray",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      1,
+      9,
+      11,
+      13,
+      14,
+      15,
+      18
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Bankaool": {
+    "creator": [
+      "PDFsharp 6.1.1 (www.pdfsharp.net)"
+    ],
+    "producer": [
+      "PDFsharp 6.1.1"
+    ],
+    "format": [
+      "PDF 1.7"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      9,
+      12
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      3,
+      4
+    ],
+    "font_types_p1": [
+      [
+        "TrueType",
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      1
+    ],
+    "img_0_width": [
+      1136,
+      294
+    ],
+    "img_0_height": [
+      75,
+      286
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      60
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Mifel": {
+    "creator": [
+      "",
+      "Microsoft\u00ae Word 2016"
+    ],
+    "producer": [
+      "OpenPDF 1.3.30",
+      "",
+      "Microsoft\u00ae Word 2016"
+    ],
+    "format": [
+      "PDF 1.5"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      22,
+      27
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "font_types_p1": [
+      [
+        "TrueType",
+        "Type0"
+      ],
+      [
+        "TrueType",
+        "Type0",
+        "Type1"
+      ],
+      [
+        "TrueType",
+        "Type1"
+      ],
+      [
+        "TrueType"
+      ]
+    ],
+    "images_count_p1": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "img_0_width": [
+      416,
+      443,
+      2756,
+      886
+    ],
+    "img_0_height": [
+      768,
+      802,
+      384,
+      119
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "ICCBased",
+      "DeviceGray",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      68,
+      39,
+      40,
+      46,
+      52,
+      30,
+      56,
+      91,
+      93,
+      62
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Albo": {
+    "creator": [
+      "pdfmake",
+      "",
+      "Samsung Electronics",
+      "PDFium"
+    ],
+    "producer": [
+      "pdfmake",
+      "Samsung Electronics",
+      "iText\u00ae 5.5.13.2 \u00a92000-2020 iText Group NV (AGPL-version); modified using iText\u00ae 5.5.13.2 \u00a92000-2020 iText Group NV (AGPL-version)",
+      "PDFium"
+    ],
+    "format": [
+      "PDF 1.4",
+      "PDF 1.7",
+      "PDF 1.3"
+    ],
+    "has_mod_date_anomaly": [
+      false,
+      true
+    ],
+    "page_count": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      3,
+      4
+    ],
+    "font_types_p1": [
+      [
+        "TrueType"
+      ],
+      [
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      1,
+      2
+    ],
+    "img_0_width": [
+      2332
+    ],
+    "img_0_height": [
+      1192
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceGray",
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      56,
+      92
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Mercado pago": {
+    "creator": [
+      ""
+    ],
+    "producer": [
+      "openhtmltopdf.com"
+    ],
+    "format": [
+      "PDF 1.7"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      145,
+      19,
+      20,
+      21,
+      22,
+      18,
+      24,
+      25,
+      26,
+      28,
+      32,
+      35,
+      169,
+      45,
+      46,
+      47,
+      49,
+      59,
+      139,
+      61,
+      60,
+      70,
+      76,
+      83,
+      345,
+      110,
+      113,
+      125
+    ],
+    "page_1_width": [
+      612.0,
+      446.2,
+      447.0
+    ],
+    "page_1_height": [
+      632.2,
+      792.0,
+      631.5
+    ],
+    "fonts_count_p1": [
+      1,
+      2
+    ],
+    "font_types_p1": [
+      [
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      1
+    ],
+    "img_0_width": [
+      2784,
+      961,
+      2050
+    ],
+    "img_0_height": [
+      400,
+      537,
+      247
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      10,
+      17,
+      26,
+      30,
+      37,
+      38,
+      40,
+      50,
+      52,
+      60,
+      62,
+      71,
+      72,
+      74,
+      79,
+      82,
+      86,
+      90,
+      100,
+      102,
+      110,
+      120,
+      122
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  },
+  "Banjercito": {
+    "creator": [
+      "Quadient~Inspire~15.0.801.18",
+      "Quadient~Inspire~15.0.836.6",
+      "Quadient Group AG~Inspire~12.0.136.0",
+      "Quadient CXM AG~Inspire~15.0.787.16"
+    ],
+    "producer": [
+      ""
+    ],
+    "format": [
+      "PDF 1.4"
+    ],
+    "has_mod_date_anomaly": [
+      false
+    ],
+    "page_count": [
+      6,
+      8,
+      10,
+      16,
+      24
+    ],
+    "page_1_width": [
+      612.0
+    ],
+    "page_1_height": [
+      792.0
+    ],
+    "fonts_count_p1": [
+      3
+    ],
+    "font_types_p1": [
+      [
+        "Type0"
+      ]
+    ],
+    "images_count_p1": [
+      3
+    ],
+    "img_0_width": [
+      464
+    ],
+    "img_0_height": [
+      563
+    ],
+    "img_0_bpc": [
+      8
+    ],
+    "img_0_colorspace": [
+      "DeviceRGB"
+    ],
+    "vector_draws_count_p1": [
+      0
+    ],
+    "has_acroform": [
+      false
+    ],
+    "is_encrypted": [
+      false
+    ]
+  }
+}
