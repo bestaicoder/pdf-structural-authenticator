@@ -22,7 +22,13 @@ async def verify_pdf(file: UploadFile = File(...)):
             shutil.copyfileobj(file.file, buffer)
             
         result = model.authenticate(temp_path)
-        return result
+        
+        # Keep only the most needed data for the API response
+        return {
+            "status": result["status"],
+            "detected_bank": result["detected_bank"],
+            "confidence_score": result["confidence_score"]
+        }
         
     finally:
         if os.path.exists(temp_path):
